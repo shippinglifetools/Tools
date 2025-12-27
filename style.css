@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f8;
+  text-align: center;
+}
+
+header {
+  background: #0a3d62;
+  color: white;
+  padding: 20px;
+}
+
+.tools {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.tool-card {
+  background: white;
+  width: 260px;
+  padding: 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: black;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.tool-card:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background: #ddd;
+  padding: 10px;
+}
